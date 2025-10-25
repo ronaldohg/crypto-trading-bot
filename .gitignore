@@ -1,0 +1,29 @@
+# Credenciales y tokens
+.env
+config/config.py
+*.key
+*.pem
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+
+SoloSignals.py
